@@ -1,0 +1,30 @@
+POST http://localhost:3030/api/books
+Content-Type: application/json
+
+{
+    "name": "Bleach",
+    "author": "Tite Kubo",
+    "genre": "Manga"
+}
+
+###
+
+GET http://localhost:3030/api/books
+
+###
+
+PUT  http://localhost:3030/api/books/697ba7753d48ce00984807d0
+Content-Type: application/json
+
+{
+    "genre" : "Young Adults"
+}
+
+###
+
+DELETE   http://localhost:3030/api/books/697bc4f95de209dd2a2b61bc
+Content-Type: application/json
+
+###
+
+GET http://localhost:3030/api/books/697ba8103d48ce00984807d2
